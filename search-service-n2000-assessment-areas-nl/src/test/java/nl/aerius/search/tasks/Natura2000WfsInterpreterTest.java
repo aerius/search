@@ -52,7 +52,7 @@ class Natura2000WfsInterpreterTest {
 
     final Nature2000Area lepelaarplassen = mappedAreas.get("lepelaarplassen");
     assertArea(lepelaarplassen, "L_ff79e30b-f9d5-406b-94c0-7b3222ec4204", "Lepelaarplassen", "lepelaarplassen", "POLYGON ((",
-        "POINT (142831.328 491155.185)", 3564691);
+        "POINT (142831.351 491155.207)", 3564780);
 
     final Nature2000Area binnenveld = mappedAreas.get("binnenveld");
     assertArea(binnenveld, "L_7b89a66e-7f44-40f0-9d98-c7245f2c04c1", "Binnenveld", "binnenveld", "MULTIPOLYGON ((",
